@@ -3,10 +3,10 @@
   <meta charset="utf-8">
   <title>Portfolio</title>
 
-  <!-- mobile responsive meta -->
-  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+  
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="A few coding tasks and projects I&#39;ve done over the years.">
-  <meta name="author" content="Noel Ruault">
+  <meta name="author" content="Noël Ruault">
   <meta name="generator" content="Hugo 0.124.1">
 
   <style>
@@ -16,40 +16,38 @@
     }
   </style>
 
-  <!-- plugins -->
   
-  <link rel="stylesheet" href="https://noel.engineer/plugins/bootstrap/bootstrap.min.css ">
+  <link rel="stylesheet" href="https://noel.engineer/plugins/bootstrap/bootstrap.min.css">
   
-  <link rel="stylesheet" href="https://noel.engineer/plugins/slick/slick.css ">
+  <link rel="stylesheet" href="https://noel.engineer/plugins/slick/slick.css">
   
-  <link rel="stylesheet" href="https://noel.engineer/plugins/themify-icons/themify-icons.css ">
+  <link rel="stylesheet" href="https://noel.engineer/plugins/themify-icons/themify-icons.css">
   
 
-  <!-- Main Stylesheet -->
   
   <link rel="stylesheet" href="https://noel.engineer/css/style.min.css" media="screen">
 
-  <!--Favicon-->
-  <link rel="shortcut icon" href="https://noel.engineer/images/favicon.ico " type="image/x-icon">
-  <link rel="icon" href="https://noel.engineer/images/favicon.ico " type="image/x-icon">
+  <link rel="icon" href="https://noel.engineer/images/favicon.ico" type="image/x-icon">
 
   
-	<!-- Global Site Tag (gtag.js) - Google Analytics -->
-	<script async src="https://www.googletagmanager.com/gtag/js?id=G-E0SG7RR73Y"></script>
-	<script>
-	  window.dataLayer = window.dataLayer || [];
-	  function gtag(){dataLayer.push(arguments);}
-	  gtag('js', new Date());
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-E0SG7RR73Y"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
 
-	  gtag('config', 'G-E0SG7RR73Y');
-	</script>
-	
+    gtag('config', 'G-E0SG7RR73Y');
+  </script>
+  
 
-  <!-- OpenGraph meta (alters social media link metadata) -->
-  <meta property="og:title" content="Hello, I'm Noël. I write code because I love to." name="title" />
-  <meta property="og:image" content="https://noel.engineer/images/meta/og-image.png " name="image" />
-  <meta property="og:description" content="Software engineer in all its amplitude. Backend partisan, Unix enthusiast, MacOs user. Always positive, eager, proactive and passionate. Skilled in agile methodologies and team procedures. Determined to achieve success." name="description" />
-
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://noel.engineer/portfolio/">
+  <meta property="og:title" content="Portfolio | Noël Ruault">
+  <meta property="og:description" content="A few coding tasks and projects I&#39;ve done over the years.">
+  <meta property="og:image" content="https://noel.engineer/images/meta/share.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
 </head>
 <body>
 <!-- preloader start -->
@@ -149,6 +147,48 @@
   <div class="container">
     
     <div class="photos-grid">
+      
+      <div class="shuffle-item photo-img"
+        data-groups="[&quot;aws&quot;,&quot;golang&quot;,&quot;terminal-ui&quot;,&quot;portfolio&quot;]">
+        <div class="position-relative rounded hover-wrapper">
+          <img src="https://noel.engineer/images/portfolio/cover-lazyaws.jpg" alt="portfolio-image" class="img-fluid rounded w-100 d-block">
+          <div class="hover-overlay">
+            <div class="hover-content">
+              <a class="btn btn-light btn-sm" href="https://noel.engineer/portfolio/lazyaws/">view project</a>
+            </div>
+          </div>
+        </div>
+        <h4 class="pt-2">lazyaws</h4>
+        <div class="content">Keyboard-driven terminal interface for AWS, with live logs and an optional chat about the account you are looking at.</div>
+      </div>
+      
+      <div class="shuffle-item photo-img"
+        data-groups="[&quot;typescript&quot;,&quot;webassembly&quot;,&quot;typesetting&quot;,&quot;portfolio&quot;]">
+        <div class="position-relative rounded hover-wrapper">
+          <img src="https://noel.engineer/images/portfolio/cover-typstmd.jpg" alt="portfolio-image" class="img-fluid rounded w-100 d-block">
+          <div class="hover-overlay">
+            <div class="hover-content">
+              <a class="btn btn-light btn-sm" href="https://noel.engineer/portfolio/typstmd/">view project</a>
+            </div>
+          </div>
+        </div>
+        <h4 class="pt-2">typstmd</h4>
+        <div class="content">Turns Markdown into a typeset PDF inside the browser. Documents never leave your machine.</div>
+      </div>
+      
+      <div class="shuffle-item photo-img"
+        data-groups="[&quot;ai-tooling&quot;,&quot;javascript&quot;,&quot;portfolio&quot;]">
+        <div class="position-relative rounded hover-wrapper">
+          <img src="https://noel.engineer/images/portfolio/cover-aitelier.jpg" alt="portfolio-image" class="img-fluid rounded w-100 d-block">
+          <div class="hover-overlay">
+            <div class="hover-content">
+              <a class="btn btn-light btn-sm" href="https://noel.engineer/portfolio/aitelier/">view project</a>
+            </div>
+          </div>
+        </div>
+        <h4 class="pt-2">aitelier</h4>
+        <div class="content">A browsable library for the prompts, skills, hooks and agents a team reuses with its AI assistants.</div>
+      </div>
       
       <div class="shuffle-item photo-img"
         data-groups="[&quot;benchmark&quot;,&quot;concurrency&quot;,&quot;golang&quot;,&quot;portfolio&quot;]">
@@ -339,14 +379,14 @@
         </div>
         <div class="col-md-4">
           <h5 class="text-light">Address</h5>
-          <p class="text-white paragraph-lg font-secondary">127.0.0.1, Mallorca</p>
+          <p class="text-white paragraph-lg font-secondary">127.0.0.1, Alicante</p>
         </div>
       </div>
     </div>
   </div>
   <div class="border-top text-center border-dark py-5">
     <p class="mb-0 text-light">Developed with &lt;3 by Noël Ruault</p>
-    <p class="mb-0 text-light">Copyright © 2024 a <a href="https://github.com/themefisher/kross-hugo/blob/master/LICENSE">MIT</a> theme by <a href="https://gohugo.io">HUGO</a></p>
+    <p class="mb-0 text-light">Copyright © 2026 a <a href="https://github.com/themefisher/kross-hugo/blob/master/LICENSE">MIT</a> theme by <a href="https://gohugo.io">HUGO</a></p>
   </div>
 </footer>
 

@@ -2,28 +2,58 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
-    <loc>https://noel.engineer/categories/benchmark/</loc>
-    <lastmod>2022-04-04T20:23:22+00:00</lastmod>
+    <loc>https://noel.engineer/portfolio/lazyaws/</loc>
+    <lastmod>2026-08-18T09:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://noel.engineer/portfolio/typstmd/</loc>
+    <lastmod>2025-03-06T09:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://noel.engineer/portfolio/aitelier/</loc>
+    <lastmod>2026-05-13T09:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://noel.engineer/categories/aws/</loc>
+    <lastmod>2026-08-18T09:00:00+00:00</lastmod>
   </url><url>
     <loc>https://noel.engineer/categories/</loc>
+    <lastmod>2026-08-18T09:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://noel.engineer/categories/golang/</loc>
+    <lastmod>2026-08-18T09:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://noel.engineer/</loc>
+    <lastmod>2026-08-18T09:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://noel.engineer/categories/portfolio/</loc>
+    <lastmod>2026-08-18T09:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://noel.engineer/portfolio/</loc>
+    <lastmod>2026-08-18T09:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://noel.engineer/categories/terminal-ui/</loc>
+    <lastmod>2026-08-18T09:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://noel.engineer/categories/ai-tooling/</loc>
+    <lastmod>2026-05-13T09:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://noel.engineer/categories/javascript/</loc>
+    <lastmod>2026-05-13T09:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://noel.engineer/categories/typescript/</loc>
+    <lastmod>2025-03-06T09:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://noel.engineer/categories/typesetting/</loc>
+    <lastmod>2025-03-06T09:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://noel.engineer/categories/webassembly/</loc>
+    <lastmod>2025-03-06T09:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://noel.engineer/categories/benchmark/</loc>
     <lastmod>2022-04-04T20:23:22+00:00</lastmod>
   </url><url>
     <loc>https://noel.engineer/categories/concurrency/</loc>
     <lastmod>2022-04-04T20:23:22+00:00</lastmod>
   </url><url>
     <loc>https://noel.engineer/portfolio/project-1/</loc>
-    <lastmod>2022-04-04T20:23:22+00:00</lastmod>
-  </url><url>
-    <loc>https://noel.engineer/categories/golang/</loc>
-    <lastmod>2022-04-04T20:23:22+00:00</lastmod>
-  </url><url>
-    <loc>https://noel.engineer/</loc>
-    <lastmod>2022-04-04T20:23:22+00:00</lastmod>
-  </url><url>
-    <loc>https://noel.engineer/categories/portfolio/</loc>
-    <lastmod>2022-04-04T20:23:22+00:00</lastmod>
-  </url><url>
-    <loc>https://noel.engineer/portfolio/</loc>
     <lastmod>2022-04-04T20:23:22+00:00</lastmod>
   </url><url>
     <loc>https://noel.engineer/portfolio/project-2/</loc>
@@ -91,27 +121,6 @@
   </url><url>
     <loc>https://noel.engineer/portfolio/project-9/</loc>
     <lastmod>2019-08-29T02:36:03+00:00</lastmod>
-  </url><url>
-    <loc>https://noel.engineer/blog/post-1/</loc>
-    <lastmod>2019-05-12T12:14:34+06:00</lastmod>
-  </url><url>
-    <loc>https://noel.engineer/blog/post-2/</loc>
-    <lastmod>2019-05-12T12:14:34+06:00</lastmod>
-  </url><url>
-    <loc>https://noel.engineer/blog/post-3/</loc>
-    <lastmod>2019-05-12T12:14:34+06:00</lastmod>
-  </url><url>
-    <loc>https://noel.engineer/blog/post-4/</loc>
-    <lastmod>2019-05-12T12:14:34+06:00</lastmod>
-  </url><url>
-    <loc>https://noel.engineer/blog/post-5/</loc>
-    <lastmod>2019-05-12T12:14:34+06:00</lastmod>
-  </url><url>
-    <loc>https://noel.engineer/blog/post-6/</loc>
-    <lastmod>2019-05-12T12:14:34+06:00</lastmod>
-  </url><url>
-    <loc>https://noel.engineer/blog/</loc>
-    <lastmod>2019-05-12T12:14:34+06:00</lastmod>
   </url><url>
     <loc>https://noel.engineer/about/</loc>
   </url><url>

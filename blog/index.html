@@ -7,12 +7,11 @@
   <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
   <meta name="description" content="This is meta description.">
   <meta name="author" content="Noel Ruault">
-  <meta name="generator" content="Hugo 0.124.1">
+  <meta name="generator" content="Hugo 0.82.1" />
 
   <style>
     :root{
       --primary-color:#366969;
-      --logo-font-size:40px;
     }
   </style>
 
@@ -45,20 +44,16 @@
 	</script>
 	
 
-  <!-- OpenGraph meta (alters social media link metadata) -->
-  <meta property="og:title" content="Hello, I'm Noël. I write code because I love to." name="title" />
-  <meta property="og:image" content="https://noel.engineer/images/meta/og-image.png " name="image" />
-  <meta property="og:description" content="Software engineer in all its amplitude. Backend partisan, Unix enthusiast, MacOs user. Always positive, eager, proactive and passionate. Skilled in agile methodologies and team procedures. Determined to achieve success." name="description" />
-
 </head>
 <body>
 <!-- preloader start -->
 <div class="preloader">
-  <div id="bounce" alt="preloader"></div>
+  
+  <img src="/images/preloader.gif " alt="preloader">
+  
 </div>
 <!-- preloader end -->
-
-<header class="navigation nav-fixed-top">
+<header class="navigation fixed-top">
   <nav class="navbar navbar-expand-lg navbar-dark">
     <a class="navbar-brand" href="https://noel.engineer/">
       
@@ -228,6 +223,38 @@
 
 
 
+<section class="section section-on-footer" data-background="https://noel.engineer/images/backgrounds/bg-dots.png">
+  <div class="container">
+    <div class="row">
+      <div class="col-12 text-center">
+        <h2 class="section-title">Contact Info</h2>
+      </div>
+      <div class="col-lg-8 mx-auto">
+        <div class="bg-white rounded text-center p-5 shadow-down">
+          <h4 class="mb-80">Contact Form</h4>
+          <form action="https://formspree.io/f/myylzawr" method="POST" class="row">
+            <div class="col-md-6">
+              <input type="text" id="name" name="name" placeholder="Full Name" class="form-control px-0 mb-4">
+            </div>
+            <div class="col-md-6">
+              <input type="email" id="email" name="email" placeholder="Email Address" class="form-control px-0 mb-4">
+            </div>
+            <div class="col-12">
+              <textarea name="message" id="message" class="form-control px-0 mb-4"
+                placeholder="Type Message Here"></textarea>
+            </div>
+            <div class="col-lg-6 col-10 mx-auto">
+              <button class="btn btn-primary w-100">send</button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+
 
 <footer class="bg-dark footer-section">
   <div class="section">
@@ -243,14 +270,14 @@
         </div>
         <div class="col-md-4">
           <h5 class="text-light">Address</h5>
-          <p class="text-white paragraph-lg font-secondary">127.0.0.1, Mallorca</p>
+          <p class="text-white paragraph-lg font-secondary">127.0.0.1, Spain</p>
         </div>
       </div>
     </div>
   </div>
   <div class="border-top text-center border-dark py-5">
     <p class="mb-0 text-light">Developed with &lt;3 by Noël Ruault</p>
-    <p class="mb-0 text-light">Copyright © 2024 a <a href="https://github.com/themefisher/kross-hugo/blob/master/LICENSE">MIT</a> theme by <a href="https://gohugo.io">HUGO</a></p>
+    <p class="mb-0 text-light">Copyright © 2021 a <a href="https://github.com/themefisher/kross-hugo/blob/master/LICENSE">MIT</a> theme by <a href="https://gethugothemes.com">gethugothemes</a></p>
   </div>
 </footer>
 
@@ -278,62 +305,45 @@
 
 
 
-  
+<script src="https://cdnjs.cloudflare.com/ajax/libs/js-cookie/2.2.1/js.cookie.min.js"></script>
+<div id="js-cookie-box" class="cookie-box cookie-box-hide">
+	This site uses cookies. By continuing to use this website, you agree to their use. <span id="js-cookie-button" class="btn btn-sm btn-primary ml-2">I Accept</span>
+</div>
+<script>
+	(function ($) {
+		const cookieBox = document.getElementById('js-cookie-box');
+		const cookieButton = document.getElementById('js-cookie-button');
+		if (!Cookies.get('cookie-box')) {
+			cookieBox.classList.remove('cookie-box-hide');
+			cookieButton.onclick = function () {
+				Cookies.set('cookie-box', true, {
+					expires:  1 
+				});
+				cookieBox.classList.add('cookie-box-hide');
+			};
+		}
+	})(jQuery);
+</script>
 
-  
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/js-cookie/2.2.1/js.cookie.min.js"></script>
-  <div id="js-cookie-box" class="cookie-box-hide cookie-box cookies-banner">
-    <div class="cookies-banner__body">
-      <div class="mb-3">
-        <br> This site uses cookies.
-      </div>
 
-      <div class="mb-3">
-        <div class="cookies-banner__pre">
-          <div class="cookies-banner__pre-inner">
-            By continuing to use this website, you agree to their use.
-            <br><br>
+<style>
+.cookie-box {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  text-align: center;
+  z-index: 9999;
+  padding: 1rem 2rem;
+  background: rgb(71, 71, 71);
+  transition: all .75s cubic-bezier(.19, 1, .22, 1);
+  color: #fdfdfd;
+}
 
-            <div class="cookies-banner__link">
-              <a id="js-cookie-yes-button" class="cookies-banner__choice-link">
-                [<b>Y</b>]es, I agree
-              </a>
-            </div>
-          </div>
-        </div>
-
-        <div id="js-close-cookie-button" class="cookies-banner__close-button">[X]</div>
-      </div>
-    </div>
-  </div>
-
-  <script>
-    (function ($) {
-      const cookieBox = document.getElementById('js-cookie-box');
-      const cookieButton = document.getElementById('js-close-cookie-button');
-      const cookieYesButton = document.getElementById('js-cookie-yes-button');
-
-      if (!Cookies.get('cookie-box')) {
-        cookieBox.classList.remove('cookie-box-hide');
-        cookieButton.onclick = function () {
-          Cookies.set('cookie-box', true, {
-            expires:  1 
-          });
-          cookieBox.classList.add('cookie-box-hide');
-        };
-        cookieYesButton.onclick = function () {
-            Cookies.set('cookie-box', true, {
-              expires:  1 
-          });
-          cookieBox.classList.add('cookie-box-hide');
-        };
-      }
-    }) (jQuery);
-  </script>
-
-  
-  
-
+.cookie-box-hide {
+  display: none;
+}
+</style>
 
 </body>
 
